@@ -28,9 +28,6 @@
 
 ## 💻 Kullanılan Teknolojiler
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-000000?style=flat&logo=python&logoColor=white)
-
 - **Python**
 - **Pygame** (grafik ve oyun döngüsü)
 
